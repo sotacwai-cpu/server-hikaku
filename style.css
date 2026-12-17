@@ -1,0 +1,396 @@
+/* 共通リセット・基本設定 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  color: #1f2937;
+  background-color: #f8fafc;
+  line-height: 1.75;
+  font-size: 16px;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* PR表記バー（ステマ規制対応） */
+.pr-bar {
+  background-color: #e2e8f0;
+  color: #475569;
+  font-size: 12px;
+  text-align: center;
+  padding: 6px 12px;
+}
+
+/* ヘッダー */
+.site-header {
+  background-color: #0f172a;
+  color: #ffffff;
+  padding: 18px 0;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.site-title a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 14px;
+}
+
+.site-nav a {
+  color: #cbd5e1;
+}
+
+.site-nav a:hover {
+  color: #ffffff;
+}
+
+/* ヒーローセクション */
+.hero {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 28px 0;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #0f172a;
+}
+
+.hero-lead {
+  margin: 0 0 12px;
+  color: #475569;
+  font-size: 15px;
+}
+
+.update-badge {
+  display: inline-block;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+/* セクション共通 */
+.section-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.section-card h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+  padding-left: 12px;
+  border-left: 4px solid #2563eb;
+  color: #0f172a;
+}
+
+.section-card h3 {
+  margin: 22px 0 10px;
+  font-size: 17px;
+  color: #1e293b;
+}
+
+/* 比較表（スマホ横スクロール対応） */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin-bottom: 14px;
+}
+
+.compare-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.compare-table th,
+.compare-table td {
+  border: 1px solid #cbd5e1;
+  padding: 12px 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.compare-table thead th {
+  background-color: #1e293b;
+  color: #ffffff;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.compare-table tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.server-name {
+  font-weight: 700;
+  font-size: 15px;
+  color: #0f172a;
+}
+
+.plan-name {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 400;
+  margin-top: 2px;
+}
+
+.price-main {
+  font-size: 17px;
+  font-weight: 700;
+  color: #dc2626;
+  white-space: nowrap;
+}
+
+.price-sub {
+  display: block;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.discount-tag {
+  display: inline-block;
+  background-color: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+
+.btn-official {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 9px 14px;
+  border-radius: 6px;
+  text-align: center;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+}
+
+.btn-official:hover {
+  background-color: #1d4ed8;
+  text-decoration: none;
+}
+
+.table-note {
+  font-size: 12px;
+  color: #64748b;
+  margin: 8px 0 0;
+}
+
+/* 記事一覧グリッド */
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.article-card {
+  display: block;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 18px;
+  background-color: #f8fafc;
+  color: #1f2937;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.article-card:hover {
+  border-color: #2563eb;
+  background-color: #ffffff;
+  text-decoration: none;
+}
+
+.article-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #2563eb;
+  background-color: #dbeafe;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.article-card h3 {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #0f172a;
+}
+
+.article-card p {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+}
+
+/* 個別記事ページ */
+.breadcrumb {
+  font-size: 13px;
+  color: #64748b;
+  margin: 16px 0;
+}
+
+.article-body {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 28px;
+  margin-bottom: 28px;
+}
+
+.article-body h1 {
+  margin: 0 0 12px;
+  font-size: 24px;
+  line-height: 1.4;
+  color: #0f172a;
+}
+
+.article-meta {
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.article-body h2 {
+  margin: 30px 0 12px;
+  font-size: 20px;
+  padding-left: 12px;
+  border-left: 4px solid #2563eb;
+  color: #0f172a;
+}
+
+.article-body h3 {
+  margin: 22px 0 8px;
+  font-size: 17px;
+  color: #1e293b;
+}
+
+.article-body ul,
+.article-body ol {
+  padding-left: 22px;
+}
+
+.article-body li {
+  margin-bottom: 8px;
+}
+
+.point-box {
+  background-color: #f1f5f9;
+  border-left: 4px solid #0f172a;
+  padding: 16px 18px;
+  border-radius: 4px;
+  margin: 18px 0;
+}
+
+.point-box strong {
+  display: block;
+  margin-bottom: 6px;
+  color: #0f172a;
+}
+
+.cta-box {
+  background-color: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 28px;
+  text-align: center;
+}
+
+.cta-box p {
+  margin: 0 0 12px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+/* フッター */
+.site-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  padding: 28px 0;
+  margin-top: 40px;
+  font-size: 13px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #e2e8f0;
+}
+
+.footer-note {
+  margin: 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+@media (max-width: 640px) {
+  .hero h1,
+  .article-body h1 {
+    font-size: 20px;
+  }
+  .section-card,
+  .article-body {
+    padding: 18px 14px;
+  }
+}
