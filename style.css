@@ -394,3 +394,93 @@ a:hover {
     padding: 18px 14px;
   }
 }
+
+/* === AUTO-UPDATE ADDITIONS === */
+.plan-name {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #475569;
+  font-weight: 500;
+}
+
+.price-main {
+  font-size: 16px;
+  color: #0f172a;
+}
+
+.price-sub {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.campaign-end {
+  display: inline-block;
+  margin-top: 3px;
+  font-size: 11px;
+  color: #b45309;
+}
+
+/* A8.net広告コードを改変せず既存 .btn-official と同等にボタン化 */
+.af-btn-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.af-btn-wrap a {
+  display: inline-block;
+  background-color: #2563eb;
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 9px 14px;
+  border-radius: 6px;
+  text-align: center;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.af-btn-wrap a:hover {
+  background-color: #1d4ed8;
+  text-decoration: none;
+}
+
+/* 1x1計測タグの読み込みを妨げずにレイアウト崩れのみ防止 */
+.af-btn-wrap img {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* 待機中（新規受付一時停止中）サーバー表示用 */
+.row-paused {
+  background-color: #f8fafc;
+  color: #64748b;
+}
+
+.status-paused {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background-color: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.btn-disabled {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 6px;
+  background-color: #cbd5e1;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
