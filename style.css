@@ -484,3 +484,121 @@ a:hover {
   font-weight: 700;
   white-space: nowrap;
 }
+
+/* === スマホ表示をカード型にする（768px以下） === */
+@media (max-width: 768px) {
+  #compare table,
+  .compare-table {
+    width: 100% !important;
+    min-width: 0 !important;
+    border: none;
+  }
+
+  #compare thead,
+  .compare-table thead {
+    display: none;
+  }
+
+  #compare tbody,
+  #compare tr,
+  #compare td,
+  .compare-table tbody,
+  .compare-table tr,
+  .compare-table td {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* 1社ごとのカード本体 */
+  #compare tbody tr,
+  .compare-table tbody tr {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+  }
+
+  /* 待機中（ConoHa WING）のカード */
+  #compare tbody tr.row-paused,
+  .compare-table tbody tr.row-paused {
+    background-color: #f8fafc;
+    border-color: #e2e8f0;
+  }
+
+  /* 各項目の共通リセット */
+  #compare tbody td,
+  .compare-table tbody td {
+    padding: 10px 0;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    text-align: left;
+    white-space: normal;
+  }
+
+  /* 1列目：サーバー名・プラン名（カード見出し） */
+  #compare tbody td:nth-child(1),
+  .compare-table tbody td:nth-child(1) {
+    padding-top: 0;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #e2e8f0;
+    font-size: 16px;
+  }
+
+  /* 2〜4列目の見出しラベルをCSSで自動追加 */
+  #compare tbody td:nth-child(2)::before,
+  #compare tbody td:nth-child(3)::before,
+  #compare tbody td:nth-child(4)::before,
+  .compare-table tbody td:nth-child(2)::before,
+  .compare-table tbody td:nth-child(3)::before,
+  .compare-table tbody td:nth-child(4)::before {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 4px;
+  }
+
+  #compare tbody td:nth-child(2)::before,
+  .compare-table tbody td:nth-child(2)::before {
+    content: "12ヶ月契約の月額目安";
+  }
+
+  #compare tbody td:nth-child(3)::before,
+  .compare-table tbody td:nth-child(3)::before {
+    content: "割引・キャンペーン・特典";
+  }
+
+  #compare tbody td:nth-child(4)::before,
+  .compare-table tbody td:nth-child(4)::before {
+    content: "初期費用 / 無料お試し";
+  }
+
+  /* 5列目：公式サイトボタン（押しやすく横幅いっぱい） */
+  #compare tbody td:nth-child(5),
+  .compare-table tbody td:nth-child(5) {
+    border-bottom: none;
+    padding-top: 14px;
+    padding-bottom: 0;
+  }
+
+  #compare .af-btn-wrap,
+  .compare-table .af-btn-wrap {
+    display: block;
+    width: 100%;
+  }
+
+  #compare .af-btn-wrap a,
+  #compare .btn-disabled,
+  .compare-table .af-btn-wrap a,
+  .compare-table .btn-disabled {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 16px;
+    font-size: 15px;
+    text-align: center;
+  }
+}
